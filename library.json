@@ -1,0 +1,7 @@
+{
+  "name": "BB8-IMU",
+  "version": "0.1.0",
+  "frameworks": "arduino",
+  "build": { "srcDir": "include" },
+  "dependencies": { "sparkfun/SparkFun BNO08x Cortex Based IMU": "1.0.6" }
+}
